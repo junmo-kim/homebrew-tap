@@ -1,9 +1,9 @@
 class Macvis < Formula
   desc "Zero-token, on-device vision for AI agents — OCR, pixel targeting, face grouping"
   homepage "https://github.com/junmo-kim/mac-local-vision"
-  url "https://github.com/junmo-kim/mac-local-vision/releases/download/v0.5.0/macvis-v0.5.0-macos-arm64.tar.gz"
-  sha256 "47ee2376301028554d62dfd77592d940ccf36d285b31149d424df2768950922d"
-  version "0.5.0"
+  url "https://github.com/junmo-kim/mac-local-vision/releases/download/v0.6.0/macvis-v0.6.0-macos-arm64.tar.gz"
+  sha256 "8143d36932059f04988b9802d7c8b3c507602e25f30d6780bcc64bae124e4959"
+  version "0.6.0"
   license "MIT"
 
   depends_on arch: :arm64
@@ -14,6 +14,6 @@ class Macvis < Formula
   end
 
   test do
-    assert_match "0.5.0", shell_output("#{bin}/macvis --version")
+    assert_match "0.6.0", shell_output("#{bin}/macvis --version")
   end
 end
