@@ -1,9 +1,9 @@
 class Aneembed < Formula
   desc "EmbeddingGemma 2 text and image embeddings on the Apple Neural Engine"
   homepage "https://github.com/junmo-kim/ANEEmbed"
-  url "https://github.com/junmo-kim/ANEEmbed/releases/download/v0.1.0/aneembed-v0.1.0-macos-arm64.tar.gz"
-  version "0.1.0"
-  sha256 "db9efe23a2cecffc90c783a1f56f25a40e94a2d401018f560c54b0d4bba398a3"
+  url "https://github.com/junmo-kim/ANEEmbed/releases/download/v0.1.1/aneembed-v0.1.1-macos-arm64.tar.gz"
+  version "0.1.1"
+  sha256 "a06414bf1c7e0caeda770fcdde4193f1eeca01d73dbff88cd42d634762f793f4"
   license "MIT"
 
   depends_on arch: :arm64
@@ -23,6 +23,6 @@ class Aneembed < Formula
   end
 
   test do
-    assert_match "aneembed 0.1.0", shell_output("#{bin}/aneembed --version")
+    assert_match "aneembed 0.1.1", shell_output("#{bin}/aneembed --version")
   end
 end
