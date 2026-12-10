@@ -8,3 +8,11 @@ brew install junmo-kim/tap/macvis
 ```
 
 Apple Silicon, macOS 26+. The bottle is the prebuilt release binary (ask-enabled).
+
+[`anerun`](https://github.com/junmo-kim/ANERun): local embeddings and decisions on the Apple Neural Engine.
+
+```bash
+brew install junmo-kim/tap/anerun
+```
+
+Apple Silicon, macOS 15+ for embeddings; decision models need macOS 27.
